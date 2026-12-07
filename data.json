@@ -1,5 +1,374 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalaccounts/1998to2024",
+            "release_date": "2026-12-07",
+            "title": "UK natural capital accounts: 1998 to 2024",
+            "edition": "1998 to 2024",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3679/fig03/index.html",
+                        "chart_type": "small-multiple-line-chart-multiline",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "multi-series"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3679/fig05/index.html",
+                        "chart_type": "small-multiple-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "small-multiple"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3679/fig08/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "environmentalaccounts",
+            "subtopic": null,
+            "series": "UK natural capital accounts",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/impactofweatheronconsumerandbusinessspendinguk/2019to2025",
+            "release_date": "2026-12-04",
+            "title": "Impact of weather on consumer and business spending, UK : 2019 to 2025",
+            "edition": "2019 to 2025",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3699/fig01/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3699/fig02/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "confidence-interval"
+                        ]
+                  },
+                  {
+                        "url": "/visualisations/dvc3699/fig03/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "confidence-interval"
+                        ]
+                  },
+                  {
+                        "url": "/visualisations/dvc3699/fig04/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "confidence-interval"
+                        ]
+                  },
+                  {
+                        "url": "/visualisations/dvc3699/fig05/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "confidence-interval"
+                        ]
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "output",
+            "series": "Impact of weather on consumer and business spending, UK",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/investmentinintangibleassetsintheuk/2024",
+            "release_date": "2026-12-04",
+            "title": "Investment in intangible assets in the UK: 2024",
+            "edition": "2024",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3691/fig06/index.html",
+                        "chart_type": "bar-chart-with-dropdown",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "dropdown"
+                        ]
+                  },
+                  {
+                        "url": "/visualisations/dvc3691/fig07/index.html",
+                        "chart_type": "clustered-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "grouped"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3691/fig08/index.html",
+                        "chart_type": "clustered-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "grouped"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/econgloss/widget_gloss/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "productivitymeasures",
+            "series": "Investment in intangible assets in the UK",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/methodologies/impactofweatheronconsumerandbusinessspendingukmethodology",
+            "release_date": "2026-12-04",
+            "title": "Impact of weather on consumer and business spending, UK, methodology",
+            "edition": null,
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3700/fig02/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "productivitymeasures",
+            "series": "Impact of weather on consumer and business spending, UK, methodology",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/methodologies/calculatingsmoothedseasonallyadjustedestimatesattheons",
+            "release_date": "2026-12-04",
+            "title": "Calculating smoothed seasonally adjusted estimates at the ONS",
+            "edition": null,
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3701/fig01/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3701/fig02/index.html",
+                        "chart_type": "stacked-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "stacked"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/econgloss/widget_gloss/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "grossdomesticproductgdp",
+            "subtopic": null,
+            "series": "Calculating smoothed seasonally adjusted estimates at the ONS",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/3december2026",
+            "release_date": "2026-12-03",
+            "title": "Business insights and impact on the UK economy: 3 December 2026",
+            "edition": "3 December 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3706/fig01/index.html",
+                        "chart_type": "small-multiple-line-chart-focus",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "focus"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "businessindustryandtrade",
+            "topic": "business",
+            "subtopic": "businessservices",
+            "series": "Business insights and impact on the UK economy",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualsmallareapopulationestimates/mid2025revisedmid2022tomid2024",
+            "release_date": "2026-12-01",
+            "title": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
+            "edition": null,
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3694/fig01/index.html",
+                        "chart_type": "clustered-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "grouped"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "populationandmigration",
+            "subtopic": "populationestimates",
+            "series": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/ukinclusiveincome/2005to2025",
+            "release_date": "2026-11-27",
+            "title": "Inclusive wealth and income accounts, UK: 2005 to 2025",
+            "edition": "2005 to 2025",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3702/fig01/index.html",
+                        "chart_type": "bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "output",
+            "series": "Inclusive wealth and income accounts, UK",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
+            "release_date": "2026-11-26",
+            "title": "Long-term international migration, provisional: year ending June 2026",
+            "edition": "year ending June 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3673/fig01/index.html",
+                        "chart_type": "waterfall",
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3673/fig02/index.html",
+                        "chart_type": "line-chart-with-area",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3673/fig03/index.html",
+                        "chart_type": "line-chart-with-area",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3673/fig04/index.html",
+                        "chart_type": "line-chart-with-area",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3673/fig05/index.html",
+                        "chart_type": "line-chart-with-area",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3673/fig07/index.html",
+                        "chart_type": "line-chart-with-area",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3673/fig08/index.html",
+                        "chart_type": "line-chart-with-area",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "populationandmigration",
+            "subtopic": "internationalmigration",
+            "series": "Long-term international migration, provisional",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/domesticabusevictimcharacteristicsenglandandwales/yearendingmarch2026",
             "release_date": "2026-11-25",
             "title": "Domestic abuse victim characteristics, England and Wales: year ending March 2026",
@@ -956,7 +1325,7 @@
                   }
             ],
             "series": "Business insights and impact on the UK economy",
-            "latest": true,
+            "latest": false,
             "theme": "businessindustryandtrade",
             "topic": "business",
             "subtopic": "businessservices"
@@ -4885,7 +5254,7 @@
                   }
             ],
             "series": "Long-term international migration, provisional",
-            "latest": true,
+            "latest": false,
             "theme": "peoplepopulationandcommunity",
             "topic": "populationandmigration",
             "subtopic": "internationalmigration"
@@ -7898,7 +8267,7 @@
                   }
             ],
             "series": "Inclusive wealth and income accounts, UK",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
             "subtopic": "output"
@@ -8650,7 +9019,7 @@
                   }
             ],
             "series": "UK natural capital accounts",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "environmentalaccounts",
             "subtopic": null
@@ -8699,7 +9068,7 @@
                   }
             ],
             "series": "Investment in intangible assets in the UK",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
             "subtopic": "productivitymeasures"

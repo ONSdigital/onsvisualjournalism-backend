@@ -1,5 +1,348 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalaccounts/1998to2024",
+            "release_date": "2026-12-07",
+            "title": "UK natural capital accounts: 1998 to 2024",
+            "vis_urls": [
+                  "/visualisations/dvc3679/fig03/index.html",
+                  "/visualisations/dvc3679/fig05/index.html",
+                  "/visualisations/dvc3679/fig08/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "70bb52279bad5bb2698b2c8d716ca280eaa162a9762d6bffd970e806520906af",
+                  "edition": "1998 to 2024",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3679/fig03/index.html",
+                              "chart_type": "small-multiple-line-chart-multiline"
+                        },
+                        {
+                              "url": "/visualisations/dvc3679/fig05/index.html",
+                              "chart_type": "small-multiple-bar-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3679/fig08/index.html",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/environmentalaccounts/methodologies/uknaturalcapitalaccountsqualityandmethodsguide",
+            "release_date": "2026-12-07",
+            "title": "UK natural capital accounts quality and methods guide",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/reviewofhistoricalgrossfixedcapitalformationcurrentandupcomingwork/december2026",
+            "release_date": "2026-12-07",
+            "title": "Review of historical gross fixed capital formation, current and upcoming work: December 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/profitabilityofukcompanies/apriltojune2026",
+            "release_date": "2026-12-04",
+            "title": "Profitability of UK companies: April to June 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/methodologies/calculatingsmoothedseasonallyadjustedestimatesattheons",
+            "release_date": "2026-12-04",
+            "title": "Calculating smoothed seasonally adjusted estimates at the ONS",
+            "vis_urls": [
+                  "/visualisations/dvc3701/fig01/index.html",
+                  "/visualisations/dvc3701/fig02/index.html",
+                  "/visualisations/econgloss/widget_gloss/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "9b036887c131609bb0e855272790623a0ab9a97fc9678cae8a58e9b85369d779",
+                  "edition": null,
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3701/fig01/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3701/fig02/index.html",
+                              "chart_type": "stacked-bar-chart"
+                        },
+                        {
+                              "url": "/visualisations/econgloss/widget_gloss/index.html",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/investmentinintangibleassetsintheuk/2024",
+            "release_date": "2026-12-04",
+            "title": "Investment in intangible assets in the UK: 2024",
+            "vis_urls": [
+                  "/visualisations/dvc3691/fig06/index.html",
+                  "/visualisations/dvc3691/fig07/index.html",
+                  "/visualisations/dvc3691/fig08/index.html",
+                  "/visualisations/econgloss/widget_gloss/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "d52486f3b1384c955da66e9d5558397b058bf3d9cb4ccd7587d98b45b182b5e8",
+                  "edition": "2024",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3691/fig06/index.html",
+                              "chart_type": "bar-chart-with-dropdown"
+                        },
+                        {
+                              "url": "/visualisations/dvc3691/fig07/index.html",
+                              "chart_type": "clustered-bar-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3691/fig08/index.html",
+                              "chart_type": "clustered-bar-chart"
+                        },
+                        {
+                              "url": "/visualisations/econgloss/widget_gloss/index.html",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/impactofweatheronconsumerandbusinessspendinguk/2019to2025",
+            "release_date": "2026-12-04",
+            "title": "Impact of weather on consumer and business spending, UK : 2019 to 2025",
+            "vis_urls": [
+                  "/visualisations/dvc3699/fig01/index.html",
+                  "/visualisations/dvc3699/fig02/index.html",
+                  "/visualisations/dvc3699/fig03/index.html",
+                  "/visualisations/dvc3699/fig04/index.html",
+                  "/visualisations/dvc3699/fig05/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "a50dc86da1236ba4d32baeb2b551be20392c164e5be3b57f764527f0268b8929",
+                  "edition": "2019 to 2025",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3699/fig01/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3699/fig02/index.html",
+                              "chart_type": "range-plot-with-confidence-intervals"
+                        },
+                        {
+                              "url": "/visualisations/dvc3699/fig03/index.html",
+                              "chart_type": "range-plot-with-confidence-intervals"
+                        },
+                        {
+                              "url": "/visualisations/dvc3699/fig04/index.html",
+                              "chart_type": "range-plot-with-confidence-intervals"
+                        },
+                        {
+                              "url": "/visualisations/dvc3699/fig05/index.html",
+                              "chart_type": "range-plot-with-confidence-intervals"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/methodologies/impactofweatheronconsumerandbusinessspendingukmethodology",
+            "release_date": "2026-12-04",
+            "title": "Impact of weather on consumer and business spending, UK, methodology",
+            "vis_urls": [
+                  "/visualisations/dvc3700/fig02/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "b7b472ec2e99c0e01cce08e99adfe9424f8f616cb101567f090f5afc60aaa119",
+                  "edition": null,
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3700/fig02/index.html",
+                              "chart_type": "line-chart"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/theeffectsoftaxesandbenefitsonhouseholdincome/financialyearending2025",
+            "release_date": "2026-12-03",
+            "title": "Effects of taxes and benefits on UK household income: financial year ending 2025",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/3december2026",
+            "release_date": "2026-12-03",
+            "title": "Business insights and impact on the UK economy: 3 December 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3706/fig01/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "8eea40456efa2d077bbc9d4abbf04a9c78b233a4e2fad98f80a23aed1ab6e930",
+                  "edition": "3 December 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3706/fig01/index.html",
+                              "chart_type": "small-multiple-line-chart-focus"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/workingandworklesshouseholds/julytoseptember2026",
+            "release_date": "2026-12-02",
+            "title": "Working and workless households in the UK: July to September 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/developingacombinedmeasureofdomesticabusesexualassaultandstalkingenglandandwales/december2026",
+            "release_date": "2026-12-02",
+            "title": "Developing a combined measure of domestic abuse, sexual victimisation and stalking, England and Wales: December 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/combinedmeasureofdomesticabusesexualvictimisationandstalkingvictimcharacteristicsenglandandwales/yearendingmarch2026",
+            "release_date": "2026-12-02",
+            "title": "Combined measure of domestic abuse, sexual victimisation and stalking victim characteristics, England and Wales: year ending March 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/labourmarketoutcomesfollowingcommunityledmusculoskeletaltreatmentengland/april2016tomarch2025",
+            "release_date": "2026-12-01",
+            "title": "Labour market outcomes following community-led musculoskeletal treatment, England: April 2016 to March 2025",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualsmallareapopulationestimates/mid2025revisedmid2022tomid2024",
+            "release_date": "2026-12-01",
+            "title": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
+            "vis_urls": [
+                  "/visualisations/dvc3694/fig01/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "dddc686265fc14e35423b7b690236b96fd571e011fa69ae2004bdae50611e500",
+                  "edition": null,
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3694/fig01/index.html",
+                              "chart_type": "clustered-bar-chart"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/businessindustryandtrade/changestobusiness/mergersandacquisitions/bulletins/mergersandacquisitionsinvolvingukcompanies/julytoseptember2026",
+            "release_date": "2026-12-01",
+            "title": "Mergers and acquisitions involving UK companies: July to September 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/capitalstocksconsumptionoffixedcapital/2026",
+            "release_date": "2026-12-01",
+            "title": "Capital stocks and fixed capital consumption, UK: 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/methodologies/capitalstocksandcapitalconsumptionqmi",
+            "release_date": "2026-12-01",
+            "title": "Capital stocks and fixed capital consumption QMI",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/householdcostsindicesforukhouseholdgroups/julytoseptember2026",
+            "release_date": "2026-11-27",
+            "title": "Household Costs Indices for UK household groups: July to September 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/quarterlysuicidedeathregistrationsinengland/2001to2025registrationsandquarter1jantomartoquarter3julytosept2026provisionaldata",
+            "release_date": "2026-11-27",
+            "title": "Quarterly suicide death registrations in England: 2001 to 2025 registrations and Quarter 1 (Jan to Mar) to Quarter 3 (July to Sept) 2026 provisional data",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/ukinclusiveincome/2005to2025",
+            "release_date": "2026-11-27",
+            "title": "Inclusive wealth and income accounts, UK: 2005 to 2025",
+            "vis_urls": [
+                  "/visualisations/dvc3702/fig01/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "f1b215dbc30d374d5ccf2854598cf9971cbbe105270150cb61a44b4a9e331f6e",
+                  "edition": "2005 to 2025",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3702/fig01/index.html",
+                              "chart_type": "bar-chart"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/researchanddevelopmentexpenditure/bulletins/businessenterpriseresearchanddevelopment/2025",
+            "release_date": "2026-11-27",
+            "title": "Business enterprise research and development, UK: 2025",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/provisionalpopulationestimatefortheuk/mid2026",
+            "release_date": "2026-11-26",
+            "title": "Provisional population estimate for the UK: mid-2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
+            "release_date": "2026-11-26",
+            "title": "Long-term international migration, provisional: year ending June 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3673/fig01/index.html",
+                  "/visualisations/dvc3673/fig02/index.html",
+                  "/visualisations/dvc3673/fig03/index.html",
+                  "/visualisations/dvc3673/fig04/index.html",
+                  "/visualisations/dvc3673/fig05/index.html",
+                  "/visualisations/dvc3673/fig07/index.html",
+                  "/visualisations/dvc3673/fig08/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "5367288f1366612c17eb373adf7297825bfa61412ca69d19e6c95c86b36eaa84",
+                  "edition": "year ending June 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3673/fig01/index.html",
+                              "chart_type": "waterfall"
+                        },
+                        {
+                              "url": "/visualisations/dvc3673/fig02/index.html",
+                              "chart_type": "line-chart-with-area"
+                        },
+                        {
+                              "url": "/visualisations/dvc3673/fig03/index.html",
+                              "chart_type": "line-chart-with-area"
+                        },
+                        {
+                              "url": "/visualisations/dvc3673/fig04/index.html",
+                              "chart_type": "line-chart-with-area"
+                        },
+                        {
+                              "url": "/visualisations/dvc3673/fig05/index.html",
+                              "chart_type": "line-chart-with-area"
+                        },
+                        {
+                              "url": "/visualisations/dvc3673/fig07/index.html",
+                              "chart_type": "line-chart-with-area"
+                        },
+                        {
+                              "url": "/visualisations/dvc3673/fig08/index.html",
+                              "chart_type": "line-chart-with-area"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/november2026",
+            "release_date": "2026-11-26",
+            "title": "Young people not in education, employment or training (NEET), UK: November 2026",
+            "vis_urls": []
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/redevelopmentofdomesticabusestatistics/november2026",
             "release_date": "2026-11-25",
             "title": "Redevelopment of domestic abuse statistics: research update November 2026",
