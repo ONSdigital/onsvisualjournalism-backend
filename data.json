@@ -36,11 +36,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "UK natural capital accounts",
+            "latest": true,
             "theme": "economy",
             "topic": "environmentalaccounts",
-            "subtopic": null,
-            "series": "UK natural capital accounts",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/impactofweatheronconsumerandbusinessspendinguk/2019to2025",
@@ -102,11 +102,11 @@
                         ]
                   }
             ],
+            "series": "Impact of weather on consumer and business spending, UK",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "output",
-            "series": "Impact of weather on consumer and business spending, UK",
-            "latest": true
+            "subtopic": "output"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/investmentinintangibleassetsintheuk/2024",
@@ -155,11 +155,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Investment in intangible assets in the UK",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "productivitymeasures",
-            "series": "Investment in intangible assets in the UK",
-            "latest": true
+            "subtopic": "productivitymeasures"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/methodologies/impactofweatheronconsumerandbusinessspendingukmethodology",
@@ -177,11 +177,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Impact of weather on consumer and business spending, UK, methodology",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "productivitymeasures",
-            "series": "Impact of weather on consumer and business spending, UK, methodology",
-            "latest": true
+            "subtopic": "productivitymeasures"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/methodologies/calculatingsmoothedseasonallyadjustedestimatesattheons",
@@ -217,11 +217,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Calculating smoothed seasonally adjusted estimates at the ONS",
+            "latest": true,
             "theme": "economy",
             "topic": "grossdomesticproductgdp",
-            "subtopic": null,
-            "series": "Calculating smoothed seasonally adjusted estimates at the ONS",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/3december2026",
@@ -242,11 +242,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Business insights and impact on the UK economy",
+            "latest": true,
             "theme": "businessindustryandtrade",
             "topic": "business",
-            "subtopic": "businessservices",
-            "series": "Business insights and impact on the UK economy",
-            "latest": true
+            "subtopic": "businessservices"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualsmallareapopulationestimates/mid2025revisedmid2022tomid2024",
@@ -266,11 +266,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "populationandmigration",
-            "subtopic": "populationestimates",
-            "series": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
-            "latest": true
+            "subtopic": "populationestimates"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/ukinclusiveincome/2005to2025",
@@ -288,11 +288,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Inclusive wealth and income accounts, UK",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "output",
-            "series": "Inclusive wealth and income accounts, UK",
-            "latest": true
+            "subtopic": "output"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
@@ -362,11 +362,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Long-term international migration, provisional",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "populationandmigration",
-            "subtopic": "internationalmigration",
-            "series": "Long-term international migration, provisional",
-            "latest": true
+            "subtopic": "internationalmigration"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/domesticabusevictimcharacteristicsenglandandwales/yearendingmarch2026",
