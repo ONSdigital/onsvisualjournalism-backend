@@ -1,5 +1,28 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/drugmisuseinenglandandwales/yearendingmarch2026",
+            "release_date": "2026-12-09",
+            "title": "Drug misuse in England and Wales: year ending March 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3677/fig03/index.html",
+                  "/visualisations/dvc3677/fig05/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "26335c5173ec801fe4cefeb07f67862c762d4f46ed9b2b0d68777b11b91579e4",
+                  "edition": "year ending March 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3677/fig03/index.html",
+                              "chart_type": "line-chart-with-dropdown"
+                        },
+                        {
+                              "url": "/visualisations/dvc3677/fig05/index.html",
+                              "chart_type": "line-chart"
+                        }
+                  ]
+            }
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalaccounts/1998to2024",
             "release_date": "2026-12-07",
             "title": "UK natural capital accounts: 1998 to 2024",
