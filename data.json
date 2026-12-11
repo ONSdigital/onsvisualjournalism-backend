@@ -1,5 +1,110 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies/bulletins/nationallifetablesunitedkingdom/2023to2025",
+            "release_date": "2026-12-10",
+            "title": "National life tables \u2013 life expectancy in the UK: 2023 to 2025",
+            "edition": "2023 to 2025",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3703/fig01/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3703/fig02/index.html",
+                        "chart_type": "small-multiple-line-chart-multiline",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "multi-series"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3703/fig03/index.html",
+                        "chart_type": "small-multiple-line-chart-multiline",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "multi-series"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "birthsdeathsandmarriages",
+            "subtopic": "lifeexpectancies",
+            "series": "National life tables \u2013 life expectancy in the UK",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/lifeexpectancyforlocalareasoftheuk/between2001to2003and2023to2025",
+            "release_date": "2026-12-10",
+            "title": "Life expectancy for local areas of the UK: between 2001 to 2003 and 2023 to 2025",
+            "edition": "between 2001 to 2003 and 2023 to 2025",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3687/fig01/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "confidence-interval"
+                        ]
+                  },
+                  {
+                        "url": "/visualisations/dvc3687/fig02/index.html",
+                        "chart_type": "choropleth",
+                        "chart_families": [
+                              "map"
+                        ],
+                        "chart_variants": [
+                              "choropleth"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3687/fig03/index.html",
+                        "chart_type": "small-multiple-line-chart-multiline",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "multi-series"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3687/fig04/index.html",
+                        "chart_type": "small-multiple-clustered-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "grouped",
+                              "small-multiple"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "healthandsocialcare",
+            "subtopic": "healthandlifeexpectancies",
+            "series": "Life expectancy for local areas of the UK",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/drugmisuseinenglandandwales/yearendingmarch2026",
             "release_date": "2026-12-09",
             "title": "Drug misuse in England and Wales: year ending March 2026",
@@ -26,11 +131,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Drug misuse in England and Wales",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "crimeandjustice",
-            "subtopic": null,
-            "series": "Drug misuse in England and Wales",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalaccounts/1998to2024",
