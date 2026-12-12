@@ -1,5 +1,129 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/bulletins/indexofservices/october2026",
+            "release_date": "2026-12-11",
+            "title": "Index of Services, UK: October 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/bulletins/indexofproduction/october2026",
+            "release_date": "2026-12-11",
+            "title": "Index of Production, UK: October 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/uktrade/october2026",
+            "release_date": "2026-12-11",
+            "title": "UK trade: October 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3710/fig01/index.html",
+                  "/visualisations/dvc3710/fig02/index.html",
+                  "/visualisations/dvc3710/fig03/index.html",
+                  "/visualisations/dvc3710/fig04/index.html",
+                  "/visualisations/dvc3710/fig05/index.html",
+                  "/visualisations/dvc3681/worldmap/index.html",
+                  "/visualisations/dvc3658/treemap-export/index.html",
+                  "/visualisations/dvc3658/treemap-import/index.html",
+                  "/visualisations/econgloss/widget_gloss/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "9db04f78047f1c3e73c8ed4ea9dcfabff8d0e76762c2e0f15797bf889f1cc1c9",
+                  "edition": "October 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3710/fig01/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3710/fig02/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3710/fig03/index.html",
+                              "chart_type": "range-plot"
+                        },
+                        {
+                              "url": "/visualisations/dvc3710/fig04/index.html",
+                              "chart_type": "range-plot"
+                        },
+                        {
+                              "url": "/visualisations/dvc3710/fig05/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3681/worldmap/index.html",
+                              "chart_type": null
+                        },
+                        {
+                              "url": "/visualisations/dvc3658/treemap-export/index.html",
+                              "chart_type": null
+                        },
+                        {
+                              "url": "/visualisations/dvc3658/treemap-import/index.html",
+                              "chart_type": null
+                        },
+                        {
+                              "url": "/visualisations/econgloss/widget_gloss/index.html",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
+            "release_date": "2026-12-11",
+            "title": "GDP monthly estimate, UK: October 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3709/fig03/index.html",
+                  "/visualisations/dvc3709/fig08/index.html",
+                  "/visualisations/dvc3709/fig09/index.html",
+                  "/visualisations/dvc3709/fig11/index.html",
+                  "/visualisations/dvc3709/fig12/index.html",
+                  "/visualisations/dvc3709/fig14/index.html",
+                  "/visualisations/econgloss/widget_gloss/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "a98b94013340d1d173959bab539d301e54981c3ab8a925bc5e2d818140423544",
+                  "edition": "October 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3709/fig03/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3709/fig08/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3709/fig09/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3709/fig11/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3709/fig12/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3709/fig14/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/econgloss/widget_gloss/index.html",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/businessindustryandtrade/constructionindustry/bulletins/constructionoutputingreatbritain/october2026",
+            "release_date": "2026-12-11",
+            "title": "Construction output in Great Britain: October 2026",
+            "vis_urls": []
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/lifeexpectancyforlocalareasoftheuk/between2001to2003and2023to2025",
             "release_date": "2026-12-10",
             "title": "Life expectancy for local areas of the UK: between 2001 to 2003 and 2023 to 2025",

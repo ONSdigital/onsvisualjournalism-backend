@@ -1,5 +1,165 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
+            "release_date": "2026-12-11",
+            "title": "GDP monthly estimate, UK: October 2026",
+            "edition": "October 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3709/fig03/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3709/fig08/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3709/fig09/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3709/fig11/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3709/fig12/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3709/fig14/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/econgloss/widget_gloss/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "grossdomesticproductgdp",
+            "subtopic": null,
+            "series": "GDP monthly estimate, UK",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/uktrade/october2026",
+            "release_date": "2026-12-11",
+            "title": "UK trade: October 2026",
+            "edition": "October 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3710/fig01/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3710/fig02/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3710/fig03/index.html",
+                        "chart_type": "range-plot",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3710/fig04/index.html",
+                        "chart_type": "range-plot",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3710/fig05/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3681/worldmap/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3658/treemap-export/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3658/treemap-import/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/econgloss/widget_gloss/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "nationalaccounts",
+            "subtopic": "balanceofpayments",
+            "series": "UK trade",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies/bulletins/nationallifetablesunitedkingdom/2023to2025",
             "release_date": "2026-12-10",
             "title": "National life tables \u2013 life expectancy in the UK: 2023 to 2025",
@@ -39,11 +199,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "National life tables \u2013 life expectancy in the UK",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "birthsdeathsandmarriages",
-            "subtopic": "lifeexpectancies",
-            "series": "National life tables \u2013 life expectancy in the UK",
-            "latest": true
+            "subtopic": "lifeexpectancies"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/lifeexpectancyforlocalareasoftheuk/between2001to2003and2023to2025",
@@ -98,11 +258,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Life expectancy for local areas of the UK",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "healthandsocialcare",
-            "subtopic": "healthandlifeexpectancies",
-            "series": "Life expectancy for local areas of the UK",
-            "latest": true
+            "subtopic": "healthandlifeexpectancies"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/drugmisuseinenglandandwales/yearendingmarch2026",
@@ -1196,7 +1356,7 @@
                   }
             ],
             "series": "GDP monthly estimate, UK",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "grossdomesticproductgdp",
             "subtopic": null
@@ -1291,7 +1451,7 @@
                   }
             ],
             "series": "UK trade",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "nationalaccounts",
             "subtopic": "balanceofpayments"
