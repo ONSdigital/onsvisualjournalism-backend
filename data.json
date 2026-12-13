@@ -67,11 +67,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "GDP monthly estimate, UK",
+            "latest": true,
             "theme": "economy",
             "topic": "grossdomesticproductgdp",
-            "subtopic": null,
-            "series": "GDP monthly estimate, UK",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/uktrade/october2026",
@@ -153,11 +153,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "UK trade",
+            "latest": true,
             "theme": "economy",
             "topic": "nationalaccounts",
-            "subtopic": "balanceofpayments",
-            "series": "UK trade",
-            "latest": true
+            "subtopic": "balanceofpayments"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies/bulletins/nationallifetablesunitedkingdom/2023to2025",
