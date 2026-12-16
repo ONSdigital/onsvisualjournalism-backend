@@ -1,5 +1,77 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/earningsandemploymentfrompayasyouearnrealtimeinformationuk/december2026",
+            "release_date": "2026-12-15",
+            "title": "Earnings and employment from Pay As You Earn Real Time Information, UK: December 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/labourforcesurveyqualityupdate/december2026",
+            "release_date": "2026-12-15",
+            "title": "UK labour market statistics quarterly quality assessment: December 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3716/fig02/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "8307ac479ca70013ac8c1eb2a3462795dae15eae9321fa773b5acaf63de06aa3",
+                  "edition": "December 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3716/fig02/index.html",
+                              "chart_type": "small-multiple-line-chart-with-area"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/publicsectoremployment/september2026",
+            "release_date": "2026-12-15",
+            "title": "Public sector employment, UK: September 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/employmentintheuk/december2026",
+            "release_date": "2026-12-15",
+            "title": "Employment in the UK: December 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+            "release_date": "2026-12-15",
+            "title": "Labour market overview, UK: December 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3715/build/"
+            ],
+            "enrichment": {
+                  "source_signature": "bfec8b2f05c19b5c600e53ab37cb50eefdd0934906be10b2089ac20d733ce47c",
+                  "edition": "December 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3715/build/",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/averageweeklyearningsingreatbritain/december2026",
+            "release_date": "2026-12-15",
+            "title": "Average weekly earnings in Great Britain: December 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/december2026",
+            "release_date": "2026-12-15",
+            "title": "Vacancies and jobs in the UK: December 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/regionallabourmarket/december2026",
+            "release_date": "2026-12-15",
+            "title": "Labour market in the regions of the UK: December 2026",
+            "vis_urls": []
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/bulletins/indexofservices/october2026",
             "release_date": "2026-12-11",
             "title": "Index of Services, UK: October 2026",

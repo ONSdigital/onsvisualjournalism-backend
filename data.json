@@ -1,5 +1,49 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/labourforcesurveyqualityupdate/december2026",
+            "release_date": "2026-12-15",
+            "title": "UK labour market statistics quarterly quality assessment: December 2026",
+            "edition": "December 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3716/fig02/index.html",
+                        "chart_type": "small-multiple-line-chart-with-area",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "employmentandlabourmarket",
+            "topic": "peopleinwork",
+            "subtopic": "employmentandemployeetypes",
+            "series": "UK labour market statistics quarterly quality assessment",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+            "release_date": "2026-12-15",
+            "title": "Labour market overview, UK: December 2026",
+            "edition": "December 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3715/build/",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "employmentandlabourmarket",
+            "topic": "peopleinwork",
+            "subtopic": "employmentandemployeetypes",
+            "series": "Labour market overview, UK",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
             "release_date": "2026-12-11",
             "title": "GDP monthly estimate, UK: October 2026",
@@ -1151,7 +1195,7 @@
                   }
             ],
             "series": "Labour market overview, UK",
-            "latest": true,
+            "latest": false,
             "theme": "employmentandlabourmarket",
             "topic": "peopleinwork",
             "subtopic": "employmentandemployeetypes"
