@@ -1,5 +1,140 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/privaterentalaffordabilityengland/2025",
+            "release_date": "2026-12-16",
+            "title": "Private rental affordability, England, Wales and Northern Ireland: 2025",
+            "vis_urls": [
+                  "/visualisations/dvc3696/Fig03/index.html",
+                  "/visualisations/dvc3696/Fig04/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "3f4ac60df352a6aaa6a29de2fd2d943f5e3baae9e83155544798bf2dde3f970b",
+                  "edition": "2025",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3696/Fig03/index.html",
+                              "chart_type": "beeswarm"
+                        },
+                        {
+                              "url": "/visualisations/dvc3696/Fig04/index.html",
+                              "chart_type": "choropleth"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/methodologies/additionalmeasuresofhousingaffordabilityqmi",
+            "release_date": "2026-12-16",
+            "title": "Housing purchase affordability, UK, QMI",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+            "release_date": "2026-12-16",
+            "title": "Private rent and house prices, UK: December 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3712/fig03/index.html",
+                  "/visualisations/dvc3712/fig04/index.html",
+                  "/visualisations/dvc3712/fig06/index.html",
+                  "/visualisations/dvc3712/fig07/index.html",
+                  "/visualisations/dvc3712/fig08/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "37a0660356bb6ca3ba0599c40e6812d6f4a280e99dcf85cf74f5df00b6810bf6",
+                  "edition": "December 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3712/fig03/index.html",
+                              "chart_type": "small-multiple-line-chart-focus"
+                        },
+                        {
+                              "url": "/visualisations/dvc3712/fig04/index.html",
+                              "chart_type": "small-multiple-line-chart-focus"
+                        },
+                        {
+                              "url": "/visualisations/dvc3712/fig06/index.html",
+                              "chart_type": "small-multiple-line-chart-focus"
+                        },
+                        {
+                              "url": "/visualisations/dvc3712/fig07/index.html",
+                              "chart_type": "choropleth"
+                        },
+                        {
+                              "url": "/visualisations/dvc3712/fig08/index.html",
+                              "chart_type": "choropleth"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/trendsinukbusinessdynamismandproductivity/2026",
+            "release_date": "2026-12-16",
+            "title": "Trends in UK business dynamism and productivity: 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3684/fig09-entryExit/index.html",
+                  "/visualisations/dvc3684/fig10/index.html",
+                  "/visualisations/dvc3684/fig11-survival/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "f262dc26d10d489dc983d170e8e6e060a5bb3443a0766fcfc4389909b635db6a",
+                  "edition": "2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3684/fig09-entryExit/index.html",
+                              "chart_type": "line-chart-with-dropdown"
+                        },
+                        {
+                              "url": "/visualisations/dvc3684/fig10/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3684/fig11-survival/index.html",
+                              "chart_type": "line-chart-with-dropdown"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/articles/estimatingexcessdeathsintheukmethodologychanges/december2026",
+            "release_date": "2026-12-16",
+            "title": "Estimating excess deaths in the UK, methodology changes: December 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3704/Fig01/index.html",
+                  "/visualisations/dvc3704/Fig02/index.html",
+                  "/visualisations/dvc3704/Fig03/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "b706c9cbe7ebfcfd98ab7abe55408c0b8e3309b213a9ebba25a87a35136d6f66",
+                  "edition": "December 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3704/Fig01/index.html",
+                              "chart_type": "range-plot-with-confidence-intervals"
+                        },
+                        {
+                              "url": "/visualisations/dvc3704/Fig02/index.html",
+                              "chart_type": "range-plot-with-confidence-intervals"
+                        },
+                        {
+                              "url": "/visualisations/dvc3704/Fig03/index.html",
+                              "chart_type": "range-plot-with-confidence-intervals"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+            "release_date": "2026-12-16",
+            "title": "Consumer price inflation, UK: November 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/producerpriceinflation/november2026",
+            "release_date": "2026-12-16",
+            "title": "Producer price inflation, UK: November 2026",
+            "vis_urls": []
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/earningsandemploymentfrompayasyouearnrealtimeinformationuk/december2026",
             "release_date": "2026-12-15",
             "title": "Earnings and employment from Pay As You Earn Real Time Information, UK: December 2026",

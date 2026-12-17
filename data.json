@@ -1,5 +1,201 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/trendsinukbusinessdynamismandproductivity/2026",
+            "release_date": "2026-12-16",
+            "title": "Trends in UK business dynamism and productivity: 2026",
+            "edition": "2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3684/fig09-entryExit/index.html",
+                        "chart_type": "line-chart-with-dropdown",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "dropdown"
+                        ]
+                  },
+                  {
+                        "url": "/visualisations/dvc3684/fig10/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3684/fig11-survival/index.html",
+                        "chart_type": "line-chart-with-dropdown",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "dropdown"
+                        ]
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "productivitymeasures",
+            "series": "Trends in UK business dynamism and productivity",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+            "release_date": "2026-12-16",
+            "title": "Private rent and house prices, UK: December 2026",
+            "edition": "December 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3712/fig03/index.html",
+                        "chart_type": "small-multiple-line-chart-focus",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "focus"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3712/fig04/index.html",
+                        "chart_type": "small-multiple-line-chart-focus",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "focus"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3712/fig06/index.html",
+                        "chart_type": "small-multiple-line-chart-focus",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "focus"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3712/fig07/index.html",
+                        "chart_type": "choropleth",
+                        "chart_families": [
+                              "map"
+                        ],
+                        "chart_variants": [
+                              "choropleth"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3712/fig08/index.html",
+                        "chart_type": "choropleth",
+                        "chart_families": [
+                              "map"
+                        ],
+                        "chart_variants": [
+                              "choropleth"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "inflationandpriceindices",
+            "subtopic": null,
+            "series": "Private rent and house prices, UK",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/articles/estimatingexcessdeathsintheukmethodologychanges/december2026",
+            "release_date": "2026-12-16",
+            "title": "Estimating excess deaths in the UK, methodology changes: December 2026",
+            "edition": "December 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3704/Fig01/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "confidence-interval"
+                        ]
+                  },
+                  {
+                        "url": "/visualisations/dvc3704/Fig02/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "confidence-interval"
+                        ]
+                  },
+                  {
+                        "url": "/visualisations/dvc3704/Fig03/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "confidence-interval"
+                        ]
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "healthandsocialcare",
+            "subtopic": "causesofdeath",
+            "series": "Estimating excess deaths in the UK, methodology changes",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/privaterentalaffordabilityengland/2025",
+            "release_date": "2026-12-16",
+            "title": "Private rental affordability, England, Wales and Northern Ireland: 2025",
+            "edition": "2025",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3696/Fig03/index.html",
+                        "chart_type": "beeswarm",
+                        "chart_families": [
+                              "scatter"
+                        ],
+                        "chart_variants": [
+                              "beeswarm"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3696/Fig04/index.html",
+                        "chart_type": "choropleth",
+                        "chart_families": [
+                              "map"
+                        ],
+                        "chart_variants": [
+                              "choropleth"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "housing",
+            "subtopic": null,
+            "series": "Private rental affordability, England, Wales and Northern Ireland",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/labourforcesurveyqualityupdate/december2026",
             "release_date": "2026-12-15",
             "title": "UK labour market statistics quarterly quality assessment: December 2026",
@@ -17,11 +213,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "UK labour market statistics quarterly quality assessment",
+            "latest": true,
             "theme": "employmentandlabourmarket",
             "topic": "peopleinwork",
-            "subtopic": "employmentandemployeetypes",
-            "series": "UK labour market statistics quarterly quality assessment",
-            "latest": true
+            "subtopic": "employmentandemployeetypes"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
@@ -37,11 +233,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Labour market overview, UK",
+            "latest": true,
             "theme": "employmentandlabourmarket",
             "topic": "peopleinwork",
-            "subtopic": "employmentandemployeetypes",
-            "series": "Labour market overview, UK",
-            "latest": true
+            "subtopic": "employmentandemployeetypes"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026",
@@ -1175,7 +1371,7 @@
                   }
             ],
             "series": "Private rent and house prices, UK",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "inflationandpriceindices",
             "subtopic": null
@@ -9253,7 +9449,7 @@
                   }
             ],
             "series": "Trends in UK business dynamism and productivity",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
             "subtopic": "productivitymeasures"
@@ -12323,7 +12519,7 @@
                   }
             ],
             "series": "Private rental affordability, England, Wales and Northern Ireland",
-            "latest": true,
+            "latest": false,
             "theme": "peoplepopulationandcommunity",
             "topic": "housing",
             "subtopic": null
