@@ -1,5 +1,164 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/bulletins/economicactivityandsocialchangeintheukrealtimeindicators/17december2026",
+            "release_date": "2026-12-17",
+            "title": "Economic activity and social change in the UK, real-time indicators: 17 December 2026",
+            "edition": "17 December 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3718/dashboard-monthly/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3718/footfall-bar-chart/index.html",
+                        "chart_type": "bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3718/vat-new/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "output",
+            "series": "Economic activity and social change in the UK, real-time indicators",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/methodologies/preliminarycurrentpriceestimatesofukownaccountdataassets2011to2024",
+            "release_date": "2026-12-17",
+            "title": "Preliminary current price estimates of UK own-account data assets: 2011 to 2024",
+            "edition": "2011 to 2024",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3698/fig01/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3698/fig02/index.html",
+                        "chart_type": "small-multiple-line-chart-multiline",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "multi-series"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3698/fig03/index.html",
+                        "chart_type": "small-multiple-line-chart-focus",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "focus"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3698/fig04/index.html",
+                        "chart_type": "small-multiple-line-chart-focus",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "focus"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3698/fig05/index.html",
+                        "chart_type": "slope-chart",
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3698/fig06/index.html",
+                        "chart_type": "small-multiple-line-chart-focus",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [
+                              "small-multiple",
+                              "focus"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "output",
+            "series": "Preliminary current price estimates of UK own-account data assets",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/publicopinionsandsocialtrendsgreatbritain/november2026",
+            "release_date": "2026-12-17",
+            "title": "Public opinions and social trends, Great Britain: November 2026",
+            "edition": "November 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3708/fig01/index.html",
+                        "chart_type": "line-chart",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3708/fig02/index.html",
+                        "chart_type": "grouped-stacked-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "grouped",
+                              "stacked"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3708/fig03/index.html",
+                        "chart_type": "grouped-stacked-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "grouped",
+                              "stacked"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "wellbeing",
+            "subtopic": null,
+            "series": "Public opinions and social trends, Great Britain",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/trendsinukbusinessdynamismandproductivity/2026",
             "release_date": "2026-12-16",
             "title": "Trends in UK business dynamism and productivity: 2026",
@@ -37,11 +196,11 @@
                         ]
                   }
             ],
+            "series": "Trends in UK business dynamism and productivity",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "productivitymeasures",
-            "series": "Trends in UK business dynamism and productivity",
-            "latest": true
+            "subtopic": "productivitymeasures"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
@@ -108,11 +267,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Private rent and house prices, UK",
+            "latest": true,
             "theme": "economy",
             "topic": "inflationandpriceindices",
-            "subtopic": null,
-            "series": "Private rent and house prices, UK",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/causesofdeath/articles/estimatingexcessdeathsintheukmethodologychanges/december2026",
@@ -154,11 +313,11 @@
                         ]
                   }
             ],
+            "series": "Estimating excess deaths in the UK, methodology changes",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "healthandsocialcare",
-            "subtopic": "causesofdeath",
-            "series": "Estimating excess deaths in the UK, methodology changes",
-            "latest": true
+            "subtopic": "causesofdeath"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/privaterentalaffordabilityengland/2025",
@@ -189,11 +348,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Private rental affordability, England, Wales and Northern Ireland",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "housing",
-            "subtopic": null,
-            "series": "Private rental affordability, England, Wales and Northern Ireland",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/labourforcesurveyqualityupdate/december2026",
@@ -1264,7 +1423,7 @@
                   }
             ],
             "series": "Public opinions and social trends, Great Britain",
-            "latest": true,
+            "latest": false,
             "theme": "peoplepopulationandcommunity",
             "topic": "wellbeing",
             "subtopic": null
@@ -1300,7 +1459,7 @@
                   }
             ],
             "series": "Economic activity and social change in the UK, real-time indicators",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
             "subtopic": "output"
