@@ -1,5 +1,115 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/reasonforinternationalmigrationinternationalstudentsupdate/december2026",
+            "release_date": "2026-12-18",
+            "title": "Reason for international migration, international students update: December 2026",
+            "edition": "December 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3693/fig01/index.html",
+                        "chart_type": "line-chart-with-dropdown",
+                        "chart_families": [
+                              "line"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": [
+                              "dropdown"
+                        ]
+                  },
+                  {
+                        "url": "/visualisations/dvc3693/fig02/index.html",
+                        "chart_type": "small-multiple-stacked-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "stacked",
+                              "small-multiple"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3693/fig03/index.html",
+                        "chart_type": "small-multiple-stacked-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "stacked",
+                              "small-multiple"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3693/fig04/index.html",
+                        "chart_type": "grouped-stacked-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "grouped",
+                              "stacked"
+                        ],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3693/fig05/index.html",
+                        "chart_type": "grouped-stacked-bar-chart",
+                        "chart_families": [
+                              "bar"
+                        ],
+                        "chart_variants": [
+                              "grouped",
+                              "stacked"
+                        ],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "populationandmigration",
+            "subtopic": "internationalmigration",
+            "series": "Reason for international migration, international students update",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/measuringprogresswellbeingandbeyondgdpintheuk/december2026",
+            "release_date": "2026-12-18",
+            "title": "Beyond GDP insights, UK headline measures of National Well-being: December 2026",
+            "edition": "December 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3711/headline-dashboard/index.html",
+                        "chart_type": null,
+                        "chart_families": [],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3711/fig01/index.html",
+                        "chart_type": "range-arrow-dot-bar-reference-plot",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  },
+                  {
+                        "url": "/visualisations/dvc3711/fig02/index.html",
+                        "chart_type": "range-arrow-dot-bar-reference-plot",
+                        "chart_families": [
+                              "range"
+                        ],
+                        "chart_variants": [],
+                        "chart_features": []
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "wellbeing",
+            "subtopic": null,
+            "series": "Beyond GDP insights, UK headline measures of National Well-being",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/bulletins/economicactivityandsocialchangeintheukrealtimeindicators/17december2026",
             "release_date": "2026-12-17",
             "title": "Economic activity and social change in the UK, real-time indicators: 17 December 2026",
@@ -29,11 +139,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Economic activity and social change in the UK, real-time indicators",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "output",
-            "series": "Economic activity and social change in the UK, real-time indicators",
-            "latest": true
+            "subtopic": "output"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/methodologies/preliminarycurrentpriceestimatesofukownaccountdataassets2011to2024",
@@ -106,11 +216,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Preliminary current price estimates of UK own-account data assets",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "output",
-            "series": "Preliminary current price estimates of UK own-account data assets",
-            "latest": true
+            "subtopic": "output"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/publicopinionsandsocialtrendsgreatbritain/november2026",
@@ -152,11 +262,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Public opinions and social trends, Great Britain",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "wellbeing",
-            "subtopic": null,
-            "series": "Public opinions and social trends, Great Britain",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/trendsinukbusinessdynamismandproductivity/2026",
@@ -3335,7 +3445,7 @@
                   }
             ],
             "series": "Beyond GDP insights, UK headline measures of National Well-being",
-            "latest": true,
+            "latest": false,
             "theme": "peoplepopulationandcommunity",
             "topic": "wellbeing",
             "subtopic": null
@@ -7744,7 +7854,7 @@
                   }
             ],
             "series": "Reason for international migration, international students update",
-            "latest": true,
+            "latest": false,
             "theme": "peoplepopulationandcommunity",
             "topic": "populationandmigration",
             "subtopic": "internationalmigration"

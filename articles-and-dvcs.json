@@ -1,5 +1,83 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/measuringprogresswellbeingandbeyondgdpintheuk/december2026",
+            "release_date": "2026-12-18",
+            "title": "Beyond GDP insights, UK headline measures of National Well-being: December 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3711/headline-dashboard/index.html",
+                  "/visualisations/dvc3711/fig01/index.html",
+                  "/visualisations/dvc3711/fig02/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "db792b5175dd501d8002985b57ae8dd2a641de9a49b7134d0787af7808c4569e",
+                  "edition": "December 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3711/headline-dashboard/index.html",
+                              "chart_type": null
+                        },
+                        {
+                              "url": "/visualisations/dvc3711/fig01/index.html",
+                              "chart_type": "range-arrow-dot-bar-reference-plot"
+                        },
+                        {
+                              "url": "/visualisations/dvc3711/fig02/index.html",
+                              "chart_type": "range-arrow-dot-bar-reference-plot"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/2026",
+            "release_date": "2026-12-18",
+            "title": "National balance sheet estimates for the UK: 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/reasonforinternationalmigrationinternationalstudentsupdate/december2026",
+            "release_date": "2026-12-18",
+            "title": "Reason for international migration, international students update: December 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3693/fig01/index.html",
+                  "/visualisations/dvc3693/fig02/index.html",
+                  "/visualisations/dvc3693/fig03/index.html",
+                  "/visualisations/dvc3693/fig04/index.html",
+                  "/visualisations/dvc3693/fig05/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "17917c5d636b00b4b10fcb07a8007d9a8cfa31da9d9774c94a51c23a2e7e9781",
+                  "edition": "December 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3693/fig01/index.html",
+                              "chart_type": "line-chart-with-dropdown"
+                        },
+                        {
+                              "url": "/visualisations/dvc3693/fig02/index.html",
+                              "chart_type": "small-multiple-stacked-bar-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3693/fig03/index.html",
+                              "chart_type": "small-multiple-stacked-bar-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3693/fig04/index.html",
+                              "chart_type": "grouped-stacked-bar-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3693/fig05/index.html",
+                              "chart_type": "grouped-stacked-bar-chart"
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026",
+            "release_date": "2026-12-18",
+            "title": "Retail sales, Great Britain: November 2026",
+            "vis_urls": []
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/bulletins/economicactivityandsocialchangeintheukrealtimeindicators/17december2026",
             "release_date": "2026-12-17",
             "title": "Economic activity and social change in the UK, real-time indicators: 17 December 2026",
