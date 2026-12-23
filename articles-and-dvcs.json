@@ -1,5 +1,116 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/businessinvestment/julytoseptember2026revisedresults",
+            "release_date": "2026-12-22",
+            "title": "Business investment in the UK: July to September 2026 revised results",
+            "vis_urls": [
+                  "/visualisations/dvc3719/fig01/index.html",
+                  "/visualisations/dvc3719/fig04/index.html",
+                  "/visualisations/econgloss/widget_gloss/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "34b31ed91140e87a36b06799254c494458d63503e406929f9ea6f0c4ae5b94b7",
+                  "edition": null,
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3719/fig01/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/dvc3719/fig04/index.html",
+                              "chart_type": "line-chart"
+                        },
+                        {
+                              "url": "/visualisations/econgloss/widget_gloss/index.html",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/bulletins/consumertrends/julytoseptember2026",
+            "release_date": "2026-12-22",
+            "title": "Consumer trends, UK: July to September 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/quarterlyeconomiccommentary/julytoseptember2026",
+            "release_date": "2026-12-22",
+            "title": "Quarterly economic commentary: July to September 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/quarterlysectoraccounts/julytoseptember2026",
+            "release_date": "2026-12-22",
+            "title": "Quarterly sector accounts, UK: July to September 2026",
+            "vis_urls": [
+                  "/visualisations/econgloss/widget_gloss/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "bf9e2a2fabcfd93f246d1d57ad3650a5bb0e5a542bc9fc460b0ba5c1a093c4d8",
+                  "edition": "July to September 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/econgloss/widget_gloss/index.html",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+            "release_date": "2026-12-22",
+            "title": "Public sector finances, UK: November 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/articles/developmentofpublicsectorfinancestatistics/november2026",
+            "release_date": "2026-12-22",
+            "title": "Economic statistics classifications and developments in public sector finances: November 2026",
+            "vis_urls": []
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026",
+            "release_date": "2026-12-22",
+            "title": "GDP quarterly national accounts, UK: July to September 2026",
+            "vis_urls": [
+                  "/visualisations/econgloss/widget_gloss/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "1ed795d2314884978f651ba5970076ec6c9c496a2193469af2869fe204f8d082",
+                  "edition": "July to September 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/econgloss/widget_gloss/index.html",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026",
+            "release_date": "2026-12-22",
+            "title": "Balance of payments, UK: July to September 2026",
+            "vis_urls": [
+                  "/visualisations/dvc3720/fig03/index.html",
+                  "/visualisations/pinkgloss/pinkbook_gloss/index.html"
+            ],
+            "enrichment": {
+                  "source_signature": "957a2e48fb2e46d23b6b6e26b64b0da40e7af62fa7527671c01b57d4585d842f",
+                  "edition": "July to September 2026",
+                  "vis": [
+                        {
+                              "url": "/visualisations/dvc3720/fig03/index.html",
+                              "chart_type": "bar-chart"
+                        },
+                        {
+                              "url": "/visualisations/pinkgloss/pinkbook_gloss/index.html",
+                              "chart_type": null
+                        }
+                  ]
+            }
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/measuringprogresswellbeingandbeyondgdpintheuk/december2026",
             "release_date": "2026-12-18",
             "title": "Beyond GDP insights, UK headline measures of National Well-being: December 2026",
