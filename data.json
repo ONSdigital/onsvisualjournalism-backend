@@ -31,11 +31,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Business investment in the UK: July to September 2026 revised results",
+            "latest": true,
             "theme": "economy",
             "topic": "grossdomesticproductgdp",
-            "subtopic": null,
-            "series": "Business investment in the UK: July to September 2026 revised results",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026",
@@ -51,11 +51,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "GDP quarterly national accounts, UK",
+            "latest": true,
             "theme": "economy",
             "topic": "grossdomesticproductgdp",
-            "subtopic": null,
-            "series": "GDP quarterly national accounts, UK",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026",
@@ -80,11 +80,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Balance of payments, UK",
+            "latest": true,
             "theme": "economy",
             "topic": "nationalaccounts",
-            "subtopic": "balanceofpayments",
-            "series": "Balance of payments, UK",
-            "latest": true
+            "subtopic": "balanceofpayments"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/quarterlysectoraccounts/julytoseptember2026",
@@ -100,11 +100,11 @@
                         "chart_features": []
                   }
             ],
+            "series": "Quarterly sector accounts, UK",
+            "latest": true,
             "theme": "economy",
             "topic": "nationalaccounts",
-            "subtopic": "uksectoraccounts",
-            "series": "Quarterly sector accounts, UK",
-            "latest": true
+            "subtopic": "uksectoraccounts"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/reasonforinternationalmigrationinternationalstudentsupdate/december2026",
